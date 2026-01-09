@@ -1,0 +1,49 @@
+/* Global */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Segoe UI", monospace;
+}
+
+body {
+  background: #050505;
+  color: #0f0;
+  height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden; /* prevent scroll */
+}
+
+.hidden {
+  display: none;
+}
+
+.calculator {
+  width: 340px;
+  background: #0a0a0a;
+  border-radius: 16px;
+  padding: 20px;
+  box-shadow: 0 0 40px #00ff8855;
+}
+
+/* Splash Screen */
+#splash {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100vw;
+  height: 100vh;
+  background: black;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 9999;
+}
+
+#splash img {
+  max-width: 100%;
+  max-height: 100%;
+  object-fit: contain; /* keeps aspect ratio */
+}
